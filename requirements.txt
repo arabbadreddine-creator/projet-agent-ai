@@ -1,0 +1,7 @@
+streamlit
+langgraph
+langchain-openai
+chromadb
+sentence-transformers
+pypdf
+pydantic
